@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community Project</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Community Project</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <p>Welcome to our community project! We’re working together to improve our neighborhood.</p>
+      <img src="project.jpg" alt="Community project image">
+	<button class="my-button">Hover Over Me</button>
+	<!-- The Button to Open the Modal -->
+	<button id="openModal">Open Modal</button>
+
+	<!-- The Modal Structure -->
+	<div id="myModal" class="modal">
+ 	 <!-- Modal content -->
+  	<div class="modal-content">
+    	<span class="close">&times;</span>
+   	 <p>This is a simple modal dialog box!</p>
+  	</div>
+	</div>    </section>
+	<div class="tooltip">Hover over me
+ 	 <span class="tooltiptext">This is the tooltip text!</span>
+	</div>
+
+  </main>
+  <footer>
+    <p>Thank you for visiting!</p>
+  </footer>
+</body>
+</html>
